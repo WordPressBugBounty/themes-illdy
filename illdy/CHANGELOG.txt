@@ -1,3 +1,7 @@
+### V 2.4.2
+- Keep current settings when earlier versions left old logo, title or section options behind.
+- Reduce database work for the latest news and related posts. Restore the current post after related content.
+
 ### V 2.4.0
 Audit release for WordPress 7.1 and PHP 8.5, tested on WordPress 7.1.2 / PHP 8.5
 with jQuery 3.7.1 and with jQuery 4.0 without Migrate. Every page, the Customizer,

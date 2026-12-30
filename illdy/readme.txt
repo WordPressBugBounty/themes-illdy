@@ -4,9 +4,9 @@ Contributors: Colorlib
 Tags: blog, entertainment, portfolio, custom-header, custom-logo, custom-menu, featured-images, footer-widgets, threaded-comments, translation-ready, theme-options
 
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.4.0
+Stable tag: 2.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -108,6 +108,10 @@ The exceptions to this license are as follows:
 	Licensed under GPLv3 for open source use.
 
 == Changelog ==
+
+= 2.4.2 =
+* Keep current settings when earlier versions left old logo, title or section options behind.
+* Reduce database work for the latest news and related posts. Restore the current post after related content.
 
 = 2.4.0 =
 Audit release for WordPress 7.1 / PHP 8.5, tested with jQuery 3.7.1 and jQuery 4.0
